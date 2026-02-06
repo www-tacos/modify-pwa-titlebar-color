@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Modify PWA Titlebar Color",
+  "version": "1.0",
+  "description": "PWAのタイトルバーの色を任意の色に変更します。",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["common.js"]
+    },
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["js/chatgpt.js"]
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["js/youtube.js"]
+    }
+  ]
+}
